@@ -3,7 +3,7 @@ Framing is indeed one of the growing fields nowadays. Many plans to start a farm
 
 **1. Communicate With The Farmers-** The ones in the field are the best to gain knowledge. Because they are the ones who can share their actual practical experiences and help you learn a lot about what you would be doing. Availability of resources, types of equipment required, selling parts, and much more can be discussed with the local farmers to get an insight into the work you are planning to initiate.
 
-**2. Select The Category Of Your Choice-**Farming is a widespread business. When we say farming, it brings a lot of classes that one needs to select. The types include poultry farming, organic farming, fish farming, poly house farming and much more. Depending upon your interest, the availability of resources, budget and several other factors, one can conclude the type of farming he is willing to do. 
+**2. Select The Category Of Your Choice-** Farming is a widespread business. When we say farming, it brings a lot of classes that one needs to select. The types include poultry farming, organic farming, fish farming, poly house farming and much more. Depending upon your interest, the availability of resources, budget and several other factors, one can conclude the type of farming he is willing to do. 
 
 **3. Know Your Soil:** It is essential to know the ground where you would be doing eth farming. Not all soils are meant to grow all types of crops, for that matter. The earth might be red, desert, alkaline, mountainous, lateral, or others—this is one of the significant factors that can help you decide how to go further. If things like these are considered well in advance, it gives a smooth start to your business and tends to flourish many folds.
 
